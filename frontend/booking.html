@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Booking | Collab Haven</title>
+  <link rel="stylesheet" href="bookingstyle.css">
+</head>
+
+<body class="page-fade">
+
+<header class="booking-header">
+  <h1>FIND YOUR WORKSPACE</h1>
+  <p>Search low prices on halls, floors, cabins and more...</p>
+</header>
+
+<!-- WHY SECTION -->
+<section class="why-section">
+  <div class="box">
+    <h3>No cancellation charges</h3>
+    <p>Free cancellations available before 2 hours of booking time.</p>
+  </div>
+
+  <div class="box">
+    <h3>Trusted reviews</h3>
+    <p>Real feedback from verified customers.</p>
+  </div>
+
+  <div class="box">
+    <h3>Global availability</h3>
+    <p>Workspaces available across multiple cities.</p>
+  </div>
+
+  <div class="box">
+    <h3>24/7 support</h3>
+    <p>We are always here to help you instantly.</p>
+  </div>
+</section>
+
+<!-- CHECK BUTTON -->
+<div class="check-btn-container">
+  <button class="check-btn" onclick="toggleWorkspaces()">
+    Check for Workspaces
+  </button>
+</div>
+
+<!-- WORKSPACES (DYNAMIC) -->
+<section id="workspaceSection" class="workspace-section hidden">
+
+  <h2 class="section-title">Available Workspaces</h2>
+
+  <div class="workspace-list">
+
+  <!-- WORKSPACE 1 -->
+  <div class="workspace-card">
+
+    <img src="images/Floor1.jpeg">
+
+    <div class="workspace-content">
+
+      <h2>Floor Workspace</h2>
+
+      <p class="location">📍 Johar Town, Lahore</p>
+
+      <p class="description">
+        Spacious collaborative workspace with premium facilities,
+        fast internet and modern interior.
+      </p>
+
+      <div class="bottom">
+
+        <span class="price">Rs. 3000 / hour</span>
+
+        <button onclick="window.location.href='floor-workspace.html'">
+  More Info
+</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- WORKSPACE 2 -->
+  <div class="workspace-card">
+
+    <img src="images/Hall1.jpeg">
+
+    <div class="workspace-content">
+
+      <h2>Conference Hall</h2>
+
+      <p class="location">📍 DHA Lahore</p>
+
+      <p class="description">
+        Professional meeting hall suitable for seminars,
+        conferences and corporate gatherings.
+      </p>
+
+      <div class="bottom">
+
+        <span class="price">Rs. 5000 / hour</span>
+
+        <button onclick="window.location.href='conference-hall.html'">
+  More Info
+</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- WORKSPACE 3 -->
+  <div class="workspace-card">
+
+    <img src="images/room1.jpeg">
+
+    <div class="workspace-content">
+
+      <h2>Private Room</h2>
+
+      <p class="location">📍 Gulberg Lahore</p>
+
+      <p class="description">
+        Peaceful private room designed for focused work
+        and business meetings.
+      </p>
+
+      <div class="bottom">
+
+        <span class="price">Rs. 1800 / hour</span>
+
+        <button onclick="window.location.href='private-room.html'">
+  More Info
+</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- WORKSPACE 4 -->
+  <div class="workspace-card">
+
+    <img src="images/cabin2.jpeg">
+
+    <div class="workspace-content">
+
+      <h2>Luxury Cabin</h2>
+
+      <p class="location">📍 Islamabad</p>
+
+      <p class="description">
+        Elegant cabin with aesthetic environment and
+        complete office setup.
+      </p>
+
+      <div class="bottom">
+
+        <span class="price">Rs. 2200 / hour</span>
+
+        <button onclick="window.location.href='luxury-cabin.html'">
+  More Info
+</button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- WORKSPACE 5 -->
+<div class="workspace-card">
+
+  <img src="images/cabin3.jpeg">
+
+  <div class="workspace-content">
+
+    <h2>Executive Cabin</h2>
+
+    <p class="location">📍 Bahria Town, Lahore</p>
+
+    <p class="description">
+      Premium executive cabin with peaceful environment
+      and modern professional setup.
+    </p>
+
+    <div class="bottom">
+
+      <span class="price">Rs. 2500 / hour</span>
+
+      <button onclick="window.location.href='executive-cabin.html'">
+  More Info
+</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- WORKSPACE 6 -->
+<div class="workspace-card">
+
+  <img src="images/Cabins1.jpeg">
+
+  <div class="workspace-content">
+
+    <h2>Premium Workspace Cabin</h2>
+
+    <p class="location">📍 Gulshan, Karachi</p>
+
+    <p class="description">
+      Elegant premium cabin designed for startups,
+      freelancers and private business meetings.
+    </p>
+
+    <div class="bottom">
+
+      <span class="price">Rs. 2800 / hour</span>
+
+      <button onclick="window.location.href='premium-workspace-cabin.html'">
+  More Info
+</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- WORKSPACE 7 -->
+<div class="workspace-card">
+
+  <img src="images/Floor2.jpeg">
+
+  <div class="workspace-content">
+
+    <h2>Shared Corporate Floor</h2>
+
+    <p class="location">📍 Blue Area, Islamabad</p>
+
+    <p class="description">
+      Spacious corporate floor with collaborative seating
+      and premium facilities.
+    </p>
+
+    <div class="bottom">
+
+      <span class="price">Rs. 4200 / hour</span>
+
+      <button onclick="window.location.href='shared-corporate-floor.html'">
+  More Info
+</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- WORKSPACE 8 -->
+<div class="workspace-card">
+
+  <img src="images/floor3.jpeg">
+
+  <div class="workspace-content">
+
+    <h2>Creative Workspace</h2>
+
+    <p class="location">📍 Clifton, Karachi</p>
+
+    <p class="description">
+      Aesthetic creative workspace ideal for designers,
+      developers and content creators.
+    </p>
+
+    <div class="bottom">
+
+      <span class="price">Rs. 3500 / hour</span>
+
+      <button onclick="window.location.href='creative-workspace.html'">
+  More Info
+</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- WORKSPACE 9 -->
+<div class="workspace-card">
+
+  <img src="images/floor4.jpeg">
+
+  <div class="workspace-content">
+
+    <h2>Business Hub Floor</h2>
+
+    <p class="location">📍 Faisalabad</p>
+
+    <p class="description">
+      Professional business floor with high-speed internet,
+      conference areas and private desks.
+    </p>
+
+    <div class="bottom">
+
+      <span class="price">Rs. 3900 / hour</span>
+
+      <button onclick="window.location.href='business-hub-floor.html'">
+  More Info
+</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- WORKSPACE 10 -->
+<div class="workspace-card">
+
+  <img src="images/floor5.jpeg">
+
+  <div class="workspace-content">
+
+    <h2>Modern Workspace Floor</h2>
+
+    <p class="location">📍 Multan</p>
+
+    <p class="description">
+      Modern collaborative environment with comfortable
+      seating and premium office atmosphere.
+    </p>
+
+    <div class="bottom">
+
+      <span class="price">Rs. 4100 / hour</span>
+
+      <button onclick="window.location.href='modern-workspace-floor.html'">
+  More Info
+</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- WORKSPACE 11 -->
+<div class="workspace-card">
+
+  <img src="images/hall2.jpeg">
+
+  <div class="workspace-content">
+
+    <h2>Event Hall</h2>
+
+    <p class="location">📍 DHA Phase 6, Lahore</p>
+
+    <p class="description">
+      Large event hall suitable for corporate events,
+      seminars and workshops.
+    </p>
+
+    <div class="bottom">
+
+      <span class="price">Rs. 6500 / hour</span>
+
+      <button onclick="window.location.href='event-hall.html'">
+  More Info
+</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- WORKSPACE 12 -->
+<div class="workspace-card">
+
+  <img src="images/hall3.jpeg">
+
+  <div class="workspace-content">
+
+    <h2>Luxury Conference Hall</h2>
+
+    <p class="location">📍 Islamabad</p>
+
+    <p class="description">
+      Luxury conference hall with advanced presentation
+      systems and modern seating.
+    </p>
+
+    <div class="bottom">
+
+      <span class="price">Rs. 7200 / hour</span>
+
+      <button onclick="window.location.href='luxury-conference-hall.html'">
+  More Info
+</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- WORKSPACE 13 -->
+<div class="workspace-card">
+
+  <img src="images/room2.jpeg">
+
+  <div class="workspace-content">
+
+    <h2>Business Meeting Room</h2>
+
+    <p class="location">📍 Johar Town, Lahore</p>
+
+    <p class="description">
+      Comfortable business meeting room with professional
+      interior and private environment.
+    </p>
+
+    <div class="bottom">
+
+      <span class="price">Rs. 2000 / hour</span>
+
+      <button onclick="window.location.href='business-meeting-room.html'">
+  More Info
+</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- WORKSPACE 14 -->
+<div class="workspace-card">
+
+  <img src="images/room3.jpeg">
+
+  <div class="workspace-content">
+
+    <h2>Premium Private Room</h2>
+
+    <p class="location">📍 Karachi</p>
+
+    <p class="description">
+      Stylish premium private room ideal for focused work
+      and executive meetings.
+    </p>
+
+    <div class="bottom">
+
+      <span class="price">Rs. 2400 / hour</span>
+
+      <button onclick="window.location.href='premium-private-room.html'">
+  More Info
+</button>
+
+    </div>
+
+  </div>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="bookingapp.js"></script>
+</body>
+</html>

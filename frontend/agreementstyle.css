@@ -1,0 +1,233 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Times New Roman", serif;
+}
+
+/* =========================
+   PAGE BACKGROUND
+========================= */
+body {
+  background: linear-gradient(135deg, #e9ecef, #f5f7fa);
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* =========================
+   MAIN WRAPPER
+========================= */
+.document-wrapper {
+  max-width: 900px;
+  width: 100%;
+}
+
+/* =========================
+   AGREEMENT PAPER (A4 STYLE)
+========================= */
+.agreement-paper {
+  background: #ffffff;
+  padding: 60px 70px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  position: relative;
+}
+
+/* =========================
+   HEADER
+========================= */
+.doc-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.doc-header p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.doc-header h1 {
+  font-size: 26px;
+  letter-spacing: 1px;
+  margin: 10px 0;
+}
+
+.double-line {
+  border-top: 3px solid #000;
+  border-bottom: 1px solid #000;
+  height: 6px;
+  margin-top: 10px;
+}
+
+/* =========================
+   INTRO SECTION
+========================= */
+.doc-intro {
+  margin-top: 25px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.doc-intro p {
+  margin-bottom: 12px;
+}
+
+/* =========================
+   BODY CONTENT
+========================= */
+.doc-body {
+  margin-top: 20px;
+}
+
+.doc-body ol {
+  padding-left: 20px;
+}
+
+.doc-body li {
+  margin-bottom: 18px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+/* =========================
+   INPUT FIELDS (IMPORTANT)
+========================= */
+.inline-input {
+  border: none;
+  border-bottom: 1px solid #000;
+  outline: none;
+  padding: 3px 6px;
+  font-size: 14px;
+  background: transparent;
+  transition: 0.2s;
+}
+
+.inline-input:focus {
+  border-bottom: 2px solid #0B1F3B;
+}
+
+.small {
+  width: 70px;
+}
+
+.long {
+  width: 260px;
+}
+
+/* =========================
+   SIGNATURE SECTION
+========================= */
+.signature-section {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+  gap: 30px;
+}
+
+.sig-line {
+  text-align: center;
+}
+
+.signature-input {
+  border: none;
+  border-bottom: 1px solid #000;
+  width: 180px;
+  text-align: center;
+  padding: 5px;
+  outline: none;
+}
+
+/* =========================
+   BUTTONS SECTION
+========================= */
+.action-buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* BASE BUTTON STYLE */
+.print-btn,
+.back-btn,
+.agree-btn {
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-size: 14px;
+}
+
+/* PRINT */
+.print-btn {
+  background: #00c9a7;
+  color: white;
+}
+
+.print-btn:hover {
+  background: #00b195;
+  transform: translateY(-2px);
+}
+
+/* BACK */
+.back-btn {
+  background: #343a40;
+  color: white;
+}
+
+.back-btn:hover {
+  background: #23272b;
+  transform: translateY(-2px);
+}
+
+/* AGREE BUTTON */
+.agree-btn {
+  background: #0B1F3B;
+  color: white;
+}
+
+.agree-btn:hover {
+  background: #142f57;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   PRINT MODE
+========================= */
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+
+  .agreement-paper {
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .action-buttons {
+    display: none;
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .agreement-paper {
+    padding: 30px;
+  }
+
+  .signature-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .long {
+    width: 100%;
+  }
+}

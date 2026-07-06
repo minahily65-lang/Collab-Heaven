@@ -1,0 +1,229 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f7fb;
+}
+
+/* HEADER */
+
+.booking-header{
+    background:#071d49;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.booking-header h1{
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.booking-header p{
+    font-size:16px;
+}
+
+/* WHY SECTION */
+
+.why-section{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin:30px 20px;
+}
+
+.box{
+    width:200px;
+    height: 130px;
+    font-size: 14.9px;
+    background:white;
+    padding:30px;
+    border-radius:16px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.box:hover{
+    transform:translateY(-8px);
+}
+
+/* BUTTON */
+
+.check-btn-container{
+    text-align:center;
+    margin:15px 0;
+}
+
+.check-btn{
+    background:#071d49;
+    color:white;
+    border:none;
+    padding:16px 45px;
+    border-radius:40px;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.check-btn:hover{
+    background:#0d2e73;
+}
+
+/* WORKSPACE SECTION */
+
+.workspace-section{
+    padding:20px 40px 50px;
+}
+
+.section-title{
+    font-size:30px;
+    margin-bottom:10px;
+}
+
+.workspace-list{
+    display:flex;
+    flex-direction:column;
+    gap:35px;
+    margin-top:20px;
+}
+
+/* CARD */
+
+.workspace-card{
+    display:flex;
+    height: 250px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.workspace-card:hover{
+    transform:translateY(-5px);
+}
+
+/* IMAGE */
+
+.workspace-card img{
+    width:45%;
+    height:320px;
+    object-fit:cover;
+}
+
+/* CONTENT */
+
+.workspace-content{
+    width:45%;
+    padding:35px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.workspace-content h2{
+    font-size:25px;
+    color:#071d49;
+    margin-bottom:-15px;
+}
+
+.location{
+    color:#777;
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.description{
+    color:#555;
+    line-height:1.7;
+    font-size:15px;
+    margin-bottom:30px;
+}
+
+/* BOTTOM */
+
+.bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.price{
+    font-size:20px;
+    font-weight:bold;
+    color:#071d49;
+}
+
+.bottom button{
+    padding:14px 35px;
+    background:#071d49;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.bottom button:hover{
+    background:#0d2e73;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:500px){
+
+    .workspace-card{
+        flex-direction:column;
+    }
+
+    .workspace-card img{
+        width:50%;
+    }
+
+    .workspace-content{
+        width:50%;
+    }
+}
+
+/* WORKSPACE TRANSITION */
+
+.hidden{
+    opacity:0;
+    transform:translateY(80px);
+    visibility:hidden;
+    max-height:0;
+    overflow:hidden;
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease,
+        max-height 1s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+    visibility:visible;
+    max-height:10000px;
+}
+
+/* CARD ANIMATION */
+
+.workspace-card{
+    animation:fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}

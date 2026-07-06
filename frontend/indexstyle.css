@@ -1,0 +1,204 @@
+
+:root {
+  --primary: #0B1F3B;
+  --accent: #1A73E8;
+  --light: #f4f7fb;
+}
+
+/* =========================
+   GLOBAL
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: #fff;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* =========================
+   LEFT SIDE
+========================= */
+.left {
+  width: 50%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: white;
+}
+
+/* BACKGROUND IMAGE */
+.left::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("images/bg1.jpg") center/cover no-repeat;
+  transform: scale(1.1);
+  filter: brightness(0.7);
+}
+
+/* DARK OVERLAY */
+.left::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 31, 59, 0.6);
+}
+
+.left * {
+  position: relative;
+  z-index: 2;
+}
+
+/* LOGO */
+.logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 150px;
+}
+
+/* TEXT */
+.center-text {
+  text-align: center;
+}
+
+.center-text h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.features p {
+  margin: 6px 0;
+}
+
+/* =========================
+   RIGHT SIDE
+========================= */
+.right {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #eef3fb, #f6f8fc);
+}
+
+/* =========================
+   LOGIN CARD
+========================= */
+.login-card {
+  background: white;
+  width: 420px;
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+}
+
+.login-card h2 {
+  margin-bottom: 20px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+/* =========================
+   SOCIAL ICONS
+========================= */
+.social-icons {
+  margin-bottom: 10px;
+}
+
+.social-icons i {
+  margin: 0 10px;
+  cursor: pointer;
+  font-size: 18px;
+  color: var(--primary);
+}
+
+/* =========================
+   OPTIONS
+========================= */
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+/* =========================
+   BUTTON
+========================= */
+#authBtn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#authBtn:hover {
+  background: var(--accent);
+}
+
+/* =========================
+   SWITCH TEXT
+========================= */
+.switch {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.switch span {
+  color: var(--accent);
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+
+  .container {
+    flex-direction: column;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+    height: 50%;
+  }
+
+  .login-card {
+    width: 90%;
+  }
+}

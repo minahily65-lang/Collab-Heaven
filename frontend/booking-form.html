@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Booking Details | Collab Haven</title>
+  <link rel="stylesheet" href="booking-formstyle.css">
+</head>
+
+<body class="page-fade booking-form-page">
+
+<!-- MARQUEE -->
+<div class="booking-marquee">
+  <div class="marquee-track">
+    <span>
+      Confirm your booking • Secure your workspace • Fast approval • Easy payment • Premium workspace experience • Collab Haven • 
+      &nbsp;&nbsp;&nbsp;
+      Confirm your booking • Secure your workspace • Fast approval • Easy payment • Premium workspace experience • Collab Haven •
+    </span>
+  </div>
+</div>
+
+<h1 class="form-title">BOOKING DETAILS</h1>
+
+<!-- ✅ FIXED FORM -->
+<form class="booking-form" onsubmit="validateBookingForm(event)">
+
+  <input type="email" id="email" placeholder="Email" required>
+
+  <div class="row">
+    <input type="text" id="firstName" placeholder="First Name" required>
+    <input type="text" id="lastName" placeholder="Last Name" required>
+  </div>
+
+  <input type="text" id="permAddress" placeholder="Permanent Address" required>
+  <input type="text" id="currAddress" placeholder="Current Address">
+
+  <div class="row">
+    <input type="text" id="region" placeholder="Region" required>
+    <input type="text" id="city" placeholder="City" required>
+  </div>
+
+  <div class="row">
+    <input type="text" id="phone" placeholder="Phone Number" required>
+    <input type="text" id="altPhone" placeholder="Alternate Phone" required>
+  </div>
+
+  <label>Date of Arrival</label>
+  <input type="date" id="arrival" required>
+
+  <label>Date of Departure</label>
+  <input type="date" id="departure" required>
+
+  <div class="row">
+    <input type="time" id="startTime" required>
+    <input type="time" id="endTime" required>
+  </div>
+
+  <input type="number" id="people" placeholder="Number of People" min="1" required>
+
+  <textarea id="extra" placeholder="Extra Requirements (write NONE if not needed)" required></textarea>
+
+  <select id="payment" required>
+    <option value="">Select Payment Method</option>
+    <option>Cash</option>
+    <option>Card</option>
+    <option>Online Payment</option>
+  </select>
+
+  <!-- ✅ FIXED BUTTON -->
+  <button type="submit" class="confirm-btn">
+    Confirm Booking
+  </button>
+
+</form>
+
+<script src="booking-formapp.js"></script>
+</body>
+</html>

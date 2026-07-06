@@ -1,0 +1,294 @@
+
+
+INSERT INTO users(email, password, remember_me)
+VALUES
+
+('ahmad@gmail.com', 'hashed_password_456', FALSE),
+
+('sara@gmail.com', 'hashed_password_789', TRUE),
+
+('minahil@gmail.com', 'hashed_password_123', TRUE);
+
+
+-- =========================================
+-- WORKSPACE CATEGORIES DATA
+-- =========================================
+
+INSERT INTO workspace_categories(category_name)
+VALUES
+('Floor Workspace'),
+
+('Conference Hall'),
+
+('Luxury Cabin'),
+
+('Executive Cabin'),
+
+('Premium Workspace Cabin'),
+
+('Shared Corporate Floor'),
+
+('Creative Workspace'),
+
+('Business Hub Floor'),
+
+('Modern Workspace Floor'),
+
+('Event Hall'),
+
+('Luxury Conference Hall'),
+
+('Business Meeting Room'),
+
+('Premium Private Room');
+
+
+-- =========================================
+-- FACILITIES DATA
+-- =========================================
+
+INSERT INTO facilities(facility_name)
+VALUES
+('WiFi'),
+
+('AC'),
+
+('Lighting'),
+
+('Power Backup'),
+
+('Projector'),
+
+('Parking'),
+
+('Meeting Room'),
+
+('Comfort Chairs'),
+
+('Coffee Area'),
+
+('Security');
+
+
+-- =========================================
+-- WORKSPACES DATA
+-- =========================================
+
+INSERT INTO workspaces(
+    workspace_name,
+    description,
+    location,
+    city,
+    hourly_price,
+    capacity
+)
+VALUES
+
+(
+    'Premium Floor Workspace',
+    'Modern collaborative workspace with fast internet and premium environment',
+    'Johar Town',
+    'Lahore',
+    3000,
+    25
+),
+
+(
+    'Luxury Conference Hall',
+    'Professional hall suitable for seminars and meetings',
+    'DHA Phase 6',
+    'Lahore',
+    5000,
+    60
+),
+
+(
+    'Executive Cabin',
+    'Premium executive cabin with peaceful environment and modern professional setup.',
+    'Bahria Town, Lahore',
+    'Islamabad',
+    2500,
+    6
+),
+
+(
+    'Creative Workspace',
+    'Creative environment for designers and developers',
+    'Clifton',
+    'Karachi',
+    3500,
+    18
+),
+
+(
+    'Floor Workspace',
+    'Spacious collaborative workspace with premium facilities, fast internet and modern interior.',
+    'Johar Town',
+    'Lahore',
+    3000,
+    5
+);
+
+
+-- =========================================
+-- WORKSPACE IMAGES DATA
+-- =========================================
+
+
+
+
+
+-- =========================================
+-- BOOKING DETAILS DATA
+-- =========================================
+
+INSERT INTO booking_details(
+
+    email,
+    first_name,
+    last_name,
+    permanent_address,
+    current_address,
+    region,
+    city,
+    phone_number,
+    alternate_phone,
+    arrival_date,
+    departure_date,
+    arrival_time,
+    departure_time,
+    number_of_people,
+    extra_requirements,
+    payment_method
+
+)
+
+VALUES
+(
+    'ahmad@gmail.com',
+    'Ahmad',
+    'Ali',
+    'Multan',
+    'DHA Lahore',
+    'Punjab',
+    'Lahore',
+    '03221234567',
+    NULL,
+    '2026-06-10',
+    '2026-06-10',
+    '11:00',
+    '16:00',
+    10,
+    'Extra Chairs',
+    'EasyPaisa'
+),
+
+(
+    'sara@gmail.com',
+    'Sara',
+    'Khan',
+    'Karachi',
+    'Clifton Apartment',
+    'Sindh',
+    'Karachi',
+    '03331234567',
+    '03441234567',
+    '2026-06-15',
+    '2026-06-15',
+    '08:00',
+    '12:00',
+    3,
+    'NONE',
+    'Bank Transfer'
+),
+(
+    'minahil@gmail.com',
+    'Minahil',
+    'Yaseen',
+    'street # 4, house # 4, baba fareed colony, chungi amar sidhu, Lahore',
+    'street # 4, house # 4, baba fareed colony, chungi amar sidhu, Lahore',
+    'Punjab',
+    'Lahore',
+    '03214562602',
+    '03234142074',
+    '05-06-2026',
+    '07-06-2026',
+    '09:00',
+    '10:00',
+    5,
+    'NONE',
+    'Cash'
+);
+
+
+-- =========================================
+-- SELECTED WORKSPACE DATA
+-- =========================================
+
+INSERT INTO selected_workspace(
+
+    user_email,
+    workspace_name,
+    workspace_location,
+    workspace_price,
+    workspace_description,
+    nearby_banks,
+    nearby_cafes,
+    nearby_restaurants,
+    nearby_transport
+
+)
+
+VALUES
+
+(
+    'ahmad@gmail.com',
+    'Luxury Conference Hall',
+    'DHA Lahore',
+    'Rs. 5000 / hour',
+    'Professional conference hall for meetings and events',
+    'UBL, Allied Bank',
+    'Coffee Bean',
+    'McDonalds, Hardees',
+    'Speedo Bus Stop'
+),
+
+(
+    'sara@gmail.com',
+    'Executive Luxury Cabin',
+    'Blue Area, Islamabad',
+    'Rs. 2500 / hour',
+    'Luxury private cabin for startups and freelancers',
+    'HBL, Bank Alfalah',
+    'Chaye Khana',
+    'Monal Downtown',
+    'Metro Station'
+)
+(
+    'minahil@gmail.com',
+    'Floor Workspace',
+    'Johar Town, Lahore',
+    'Rs. 3000 / hour',
+    'Spacious collaborative workspace with premium facilities, fast internet and modern interior.',
+    'HBL, Meezan Bank',
+    'Cafes and tea spots',
+    'Restaurants nearby',
+    'Bus stop within 5 minutes'
+);
+
+
+-- =========================================
+-- SAMPLE SELECT QUERIES
+-- =========================================
+
+SELECT * FROM users;
+
+SELECT * FROM workspaces;
+
+SELECT * FROM facilities;
+
+SELECT * FROM workspace_facilities;
+
+SELECT * FROM booking_details;
+
+SELECT * FROM selected_workspace;

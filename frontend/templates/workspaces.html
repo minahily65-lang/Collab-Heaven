@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>All Workspaces</title>
+
+    <style>
+
+        body{
+            font-family:Arial;
+            background:#f5f5f5;
+            padding:40px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            margin-bottom:20px;
+            border-radius:15px;
+            box-shadow:0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        img{
+            width:300px;
+            border-radius:12px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<h1>Available Workspaces</h1>
+
+{% for workspace in workspaces %}
+
+<div class="card">
+
+    <h2>{{ workspace.title }}</h2>
+
+    <img src="{{ workspace.image_url }}">
+
+    <p><b>Location:</b> {{ workspace.location }}</p>
+
+    <p><b>Type:</b> {{ workspace.type }}</p>
+
+    <p><b>Price:</b> Rs. {{ workspace.price_per_hour }}/hour</p>
+
+    <p><b>Description:</b> {{ workspace.description }}</p>
+
+    <p><b>Capacity:</b> {{ workspace.capacity }}</p>
+
+</div>
+
+{% endfor %}
+
+</body>
+</html>

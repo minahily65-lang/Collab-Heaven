@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body.booking-form-page {
+  background: linear-gradient(135deg, #eef3fb, #f7f9fc);
+  min-height: 100vh;
+}
+
+/* =========================
+   MARQUEE (SMOOTH CONTINUOUS)
+========================= */
+.booking-marquee {
+  background: #0B1F3B;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  padding: 12px 0;
+}
+
+/* moving text */
+.booking-marquee span {
+  display: inline-block;
+  padding-left: 100%;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  animation: scrollText 18s linear infinite;
+}
+
+/* smooth infinite loop */
+@keyframes scrollText {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* =========================
+   TITLE
+========================= */
+.form-title {
+  text-align: center;
+  margin: 30px 0;
+  font-size: 32px;
+  color: #0B1F3B;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   FORM CONTAINER
+========================= */
+.booking-form {
+  width: 75%;
+  margin: auto;
+  background: white;
+  padding: 45px;
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.12);
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* INPUTS */
+.booking-form input,
+.booking-form textarea,
+.booking-form select {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+/* focus effect */
+.booking-form input:focus,
+.booking-form textarea:focus,
+.booking-form select:focus {
+  border-color: #00c9a7;
+  box-shadow: 0 0 8px rgba(0,201,167,0.2);
+}
+
+/* ROW INPUTS */
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+.row input {
+  flex: 1;
+}
+
+/* LABEL */
+.booking-form label {
+  font-size: 13px;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* TEXTAREA */
+textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+/* =========================
+   CONFIRM BUTTON
+========================= */
+.confirm-btn {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 30px;
+  border: none;
+  background: #00c9a7;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.confirm-btn:hover {
+  background: #00b195;
+  transform: translateY(-3px);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  .booking-form {
+    width: 92%;
+    padding: 25px;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .form-title {
+    font-size: 24px;
+  }
+}
